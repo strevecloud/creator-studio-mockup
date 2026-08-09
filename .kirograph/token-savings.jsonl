@@ -1,0 +1,2 @@
+{"timestamp":1786047148202,"command":"kirograph_status","originalTokens":500,"compressedTokens":135,"strategy":"graph:kirograph_status","sessionId":"ae09f1dc334cd17c","source":"graph"}
+{"timestamp":1786047148839,"command":"kirograph_files","originalTokens":2000,"compressedTokens":48,"strategy":"graph:kirograph_files","sessionId":"ae09f1dc334cd17c","source":"graph"}
